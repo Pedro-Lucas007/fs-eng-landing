@@ -5,347 +5,291 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>FS ENG | Dev & Learn</title>
-  <meta name="description" content="Landing page da FS ENG com projetos, serviços e contato.">
+  <title>Pedro Lucas | PEDRO.DEV</title>
+  <meta name="description"
+    content="Pedro Lucas, dev em formação. Projetos reais até a 1ª vaga e landing pages para pequenos negócios.">
+  <meta name="theme-color" content="#1A1A1A">
 
-  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Pedro Lucas | PEDRO.DEV">
+  <meta property="og:description" content="Dev em formação: projetos reais até a 1ª vaga.">
+  <meta property="og:image" content="https://pedro-lucas007.github.io/fs-eng-landing/assets/images/previews/barbershop-landing.webp">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="assets/logo/favicon-pedrodev.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
   <!-- CABEÇALHO -->
   <header class="header">
     <div class="container header-content">
-      <a href="#hero" class="logo-link">
-        <img src="assets/logo/logo_horizontal.png" alt="Logo FS ENG" class="logo">
+      <a href="#inicio" class="logo" aria-label="PEDRO.DEV, voltar ao início">
+        PEDRO<span class="logo-dot">.</span>DEV
       </a>
 
       <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"
         aria-controls="menu-principal">
-        ☰
+        <span></span><span></span><span></span>
       </button>
 
       <nav class="nav" id="menu-principal">
-        <a href="#hero">Início</a>
-        <a href="#services">Serviços</a>
-        <a href="#projects">Projetos</a>
-        <a href="#about">Sobre</a>
-        <a href="#contact" class="nav-cta">Fale comigo</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#servico">Landing page</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="nav-cta">Contato</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
 
     <!-- HERO -->
-    <section id="hero" class="hero">
-      <div class="container hero-content">
-        <span class="hero-badge">Desenvolvimento & Aprendizado</span>
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Pedro Lucas · dev em formação</p>
 
-        <div class="hero-main">
-          <div class="hero-title">
-            <h1>
-              Transformo ideias em
-              <span class="highlight">soluções digitais</span>
-              funcionais e limpas.
-            </h1>
-          </div>
+          <h1>Tecnologia explicada <span class="accent">sem enrolação.</span></h1>
 
-          <div class="hero-image">
-            <img src="assets/images/hero-image.png" alt="Ilustração desenvolvimento">
+          <p class="hero-lead">
+            Estou construindo projetos reais até a minha primeira vaga.
+            E enquanto ela não chega, faço landing pages para pequenos negócios.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projetos" class="btn btn-ghost">Ver meus projetos</a>
+            <a href="#servico" class="btn btn-ghost">Quero uma landing page</a>
           </div>
         </div>
 
-        <p class="hero-description">
-          Sou estudante de engenharia de software e estou construindo projetos reais,
-          aprendendo na prática e ajudando pessoas e negócios com soluções digitais.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#contact" class="btn btn-primary">Fale comigo no WhatsApp</a>
-          <a href="#projects" class="btn btn-secondary">Ver projetos</a>
+        <div class="hero-photo">
+          <img src="assets/images/pedro.webp" alt="Pedro Lucas sorrindo, de óculos e camiseta branca" width="720"
+            height="1080" fetchpriority="high">
         </div>
       </div>
-    </section>
 
-    <!-- SERVIÇOS -->
-    <section id="services" class="services section">
-      <div class="container">
-        <div class="section-heading">
-          <span class="section-line"></span>
-          <h2 class="section-title">O que eu faço</h2>
-        </div>
-
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon">
-              <img src="assets/icons/services/code.svg" alt="">
-            </div>
-            <h3>Desenvolvimento Web</h3>
-            <p>Criação de páginas e interfaces simples, organizadas e responsivas.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">
-              <img src="assets/icons/services/interface.svg" alt="">
-            </div>
-            <h3>Projetos de Portfólio</h3>
-            <p>Desenvolvimento de projetos práticos para estudo, evolução e apresentação profissional.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">
-              <img src="assets/icons/services/idea.svg" alt="">
-            </div>
-            <h3>Soluções Digitais</h3>
-            <p>Organização de ideias, páginas de apresentação, menus digitais e outras soluções úteis.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">
-              <img src="assets/icons/services/performance.svg" alt="">
-            </div>
-            <h3>Suporte e Intermediação</h3>
-            <p>Ajuda para resolver demandas técnicas com acompanhamento e direcionamento.</p>
-          </article>
-        </div>
+      <!-- Dois caminhos: recrutador ou negócio -->
+      <div class="container paths">
+        <a href="#projetos" class="path-card">
+          <span class="path-label">Você é recrutador ou dev?</span>
+          <strong>Veja o que eu já construí</strong>
+          <span class="path-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#servico" class="path-card">
+          <span class="path-label">Você tem um negócio?</span>
+          <strong>Coloque ele na internet</strong>
+          <span class="path-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
 
     <!-- PROJETOS -->
-    <section id="projects" class="projects section">
+    <section id="projetos" class="section">
       <div class="container">
-        <div class="section-heading">
-          <span class="section-line"></span>
-          <h2 class="section-title">Projetos em destaque</h2>
-        </div>
+        <header class="section-head">
+          <p class="eyebrow">Projetos</p>
+          <h2>Três negócios, três sites <span class="accent">de verdade</span></h2>
+          <p class="section-lead">
+            Cada um resolve um problema real: agendar um corte, pedir um lanche, vender um produto digital.
+            Clique e use, todos funcionam no celular.
+          </p>
+        </header>
 
-        <div class="projects-grid">
+        <div class="projects">
 
-          <article class="project-card">
-            <div class="project-image">
-              <img src="projects/barbershop-landing/assets/images/hero/hero-main.png"
-                alt="Preview da landing page de barbearia">
-            </div>
-
-            <h3>Landing Page Barbearia</h3>
-
-            <p>
-              Página premium para barbearia com serviços, profissionais, planos,
-              agendamento e contato via WhatsApp.
-            </p>
-
-            <div class="project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-
-            <div class="project-buttons">
-              <a href="projects/barbershop-landing/index.html" class="btn btn-primary">
-                Ver projeto
-              </a>
-
-              <a href="https://github.com/Pedro-Lucas007/fs-eng-landing/tree/main/projects/barbershop-landing"
-                target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                Ver código
-              </a>
+          <article class="project">
+            <a href="projects/barbershop-landing/index.html" class="project-shot">
+              <img src="assets/images/previews/barbershop-landing.webp"
+                alt="Tela inicial do site da barbearia Virtuoso" width="960" height="600" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-type">Barbearia</p>
+              <h3>Virtuoso Barbearia</h3>
+              <p>Serviços, profissionais, planos de assinatura e agendamento que já chega pronto no WhatsApp.</p>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="projects/barbershop-landing/index.html" class="link-strong">Abrir o site</a>
+                <a href="https://github.com/Pedro-Lucas007/fs-eng-landing/tree/main/projects/barbershop-landing"
+                  target="_blank" rel="noopener noreferrer" class="link-soft">Ver o código</a>
+              </div>
             </div>
           </article>
 
-          <article class="project-card">
-
-            <div class="project-image">
-              <img src="projects/brasaburgers-landing/assets/images/burger-hero.png"
-                alt="Preview da landing page Brasa Burgers">
+          <article class="project">
+            <a href="projects/brasaburgers-landing/index.html" class="project-shot">
+              <img src="assets/images/previews/brasaburgers-landing.webp"
+                alt="Tela inicial do site da hamburgueria Brasa Burgers" width="960" height="600" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-type">Hamburgueria</p>
+              <h3>Brasa Burgers</h3>
+              <p>Cardápio com carrinho que soma o pedido e manda tudo para o WhatsApp da loja.</p>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="projects/brasaburgers-landing/index.html" class="link-strong">Abrir o site</a>
+                <a href="https://github.com/Pedro-Lucas007/fs-eng-landing/tree/main/projects/brasaburgers-landing"
+                  target="_blank" rel="noopener noreferrer" class="link-soft">Ver o código</a>
+              </div>
             </div>
-
-            <h3>Landing Page Hamburgueria</h3>
-
-            <p>
-              Landing page premium para hamburgueria artesanal com cardápio interativo,
-              carrinho funcional e integração direta com WhatsApp.
-            </p>
-
-            <div class="project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-
-            <div class="project-buttons">
-
-              <a href="projects/brasaburgers-landing/index.html" class="btn btn-primary">
-                Ver projeto
-              </a>
-
-              <a href="https://github.com/Pedro-Lucas007/fs-eng-landing/tree/main/projects/brasaburgers-landing"
-                target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                Ver código
-              </a>
-
-
-            </div>
-
           </article>
 
-          <article class="project-card">
-
-            <div class="project-image">
-              <img src="projects/digital-store-landing/assets/images/preview.png"
-                alt="Preview da landing page Digital Store">
+          <article class="project">
+            <a href="projects/digital-store-landing/index.html" class="project-shot">
+              <img src="assets/images/previews/digital-store-landing.webp"
+                alt="Tela inicial do site da loja Digital Store" width="960" height="600" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="project-type">Loja de produtos digitais</p>
+              <h3>Digital Store</h3>
+              <p>Vitrine de artes e templates com depoimentos, passo a passo da compra e foco em vender.</p>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="projects/digital-store-landing/index.html" class="link-strong">Abrir o site</a>
+                <a href="https://github.com/Pedro-Lucas007/fs-eng-landing/tree/main/projects/digital-store-landing"
+                  target="_blank" rel="noopener noreferrer" class="link-soft">Ver o código</a>
+              </div>
             </div>
-
-            <h3>Landing Page Digital Store</h3>
-
-            <p>
-              Landing page moderna para venda de produtos digitais com visual premium,
-              animações, responsividade e foco em conversão de clientes.
-            </p>
-
-            <div class="project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-
-            <div class="project-buttons">
-
-              <a href="projects/digital-store-landing/index.html" class="btn btn-primary">
-                Ver projeto
-              </a>
-
-              <a href="https://github.com/Pedro-Lucas007/fs-eng-landing/tree/main/projects/digital-store-landing"
-                target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                Ver código
-              </a>
-
-            </div>
-
           </article>
 
         </div>
 
-        <div class="projects-cta">
-          <a href="projects/index.html" class="btn btn-primary">
-            Ver todos os projetos
-          </a>
+        <div class="stack">
+          <p class="stack-title">O que eu uso hoje</p>
+          <ul class="tags tags-lg">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Git e GitHub</li><li>Sites responsivos</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- TECNOLOGIAS -->
-    <section id="technologies" class="technologies section">
-      <div class="container">
-        <div class="section-heading">
-          <span class="section-line"></span>
-          <h2 class="section-title">Tecnologias</h2>
+    <!-- SERVIÇO -->
+    <section id="servico" class="section section-alt">
+      <div class="container service-grid">
+        <div>
+          <p class="eyebrow">Para o seu negócio</p>
+          <h2>Uma página que leva o cliente direto para o seu WhatsApp</h2>
+          <p class="section-lead">
+            Barbearia, lanchonete, salão, loja. Se o seu cliente te procura no celular,
+            ele precisa achar uma página clara, bonita e com um botão para falar com você.
+          </p>
+
+          <ul class="checklist">
+            <li>Funciona bem no celular</li>
+            <li>Botão de WhatsApp com mensagem pronta</li>
+            <li>Seus serviços, cardápio ou produtos organizados</li>
+            <li>Endereço, horário e link para o Instagram</li>
+            <li>Publicada na internet com um link para colocar na bio</li>
+          </ul>
         </div>
 
-        <div class="tech-grid">
-          <article class="tech-item">
-            <img src="assets/icons/tech/html.svg" alt="">
-            <span>HTML</span>
-          </article>
+        <div class="steps-box">
+          <p class="steps-title">Como funciona</p>
+          <ol class="steps">
+            <li>
+              <strong>A gente conversa</strong>
+              <span>Você me conta do seu negócio pelo WhatsApp e me manda fotos e informações.</span>
+            </li>
+            <li>
+              <strong>Eu monto a página</strong>
+              <span>Te mostro uma prévia e ajusto até ficar do seu jeito.</span>
+            </li>
+            <li>
+              <strong>Ela vai pro ar</strong>
+              <span>Você recebe o link pronto para divulgar.</span>
+            </li>
+          </ol>
 
-          <article class="tech-item">
-            <img src="assets/icons/tech/css.svg" alt="">
-            <span>CSS</span>
-          </article>
-
-          <article class="tech-item">
-            <img src="assets/icons/tech/javascript.svg" alt="">
-            <span>JavaScript</span>
-          </article>
-
-          <article class="tech-item">
-            <img src="assets/icons/tech/python.svg" alt="">
-            <span>Python</span>
-          </article>
-
-          <article class="tech-item">
-            <img src="assets/icons/tech/git.svg" alt="">
-            <span>Git</span>
-          </article>
-
-          <article class="tech-item">
-            <img src="assets/icons/tech/responsive.svg" alt="">
-            <span>Responsivo</span>
-          </article>
+          <a href="https://wa.me/5588981048374?text=Oi%20Pedro!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page%20para%20o%20meu%20neg%C3%B3cio."
+            target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+            Pedir orçamento no WhatsApp
+          </a>
+          <p class="steps-note">Sem compromisso. Respondo pessoalmente.</p>
         </div>
       </div>
     </section>
 
     <!-- SOBRE -->
-    <section id="about" class="about section">
-      <div class="container about-content">
-        <div class="about-image">
-          <img src="assets/images/foto-perfil.png" alt="Foto de Pedro Lucas">
-        </div>
-
+    <section id="sobre" class="section">
+      <div class="container about">
         <div class="about-text">
-          <div class="section-heading">
-            <span class="section-line"></span>
-            <h2 class="section-title">Sobre mim</h2>
-          </div>
-
+          <p class="eyebrow">Sobre</p>
+          <h2>Oi, eu sou o Pedro</h2>
           <p>
-            Estou construindo minha evolução na área de tecnologia com foco em clareza,
-            prática e desenvolvimento real. Esta página reúne meus projetos, minha identidade
-            profissional e as soluções que posso oferecer.
+            Estudo engenharia de software e aprendo do jeito que mais funciona pra mim:
+            construindo coisas que alguém de verdade usaria. Cada projeto aqui começou com uma pergunta
+            simples, tipo "como uma barbearia recebe agendamento sem ficar presa no telefone?".
           </p>
-
-          <div class="about-badges">
-            <span class="about-badge badge-focus">Foco</span>
-            <span class="about-badge badge-quality">Qualidade</span>
-            <span class="about-badge badge-growth">Evolução</span>
-          </div>
+          <p>
+            No Instagram eu mostro esse caminho até a primeira vaga e explico tecnologia
+            sem enrolação, do jeito que eu queria que tivessem me explicado.
+          </p>
+          <a href="https://www.instagram.com/pedro.dev007" target="_blank" rel="noopener noreferrer"
+            class="insta-link">
+            Acompanhe em <span class="accent">@pedro.dev007</span>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- CONTATO -->
-    <section id="contact" class="contact section">
-      <div class="container contact-box">
-        <h2>Vamos tirar sua ideia do papel?</h2>
-        <p>Entre em contato e vamos conversar sobre seu projeto ou necessidade.</p>
+    <section id="contato" class="section section-alt">
+      <div class="container contact">
+        <h2>Vamos conversar?</h2>
+        <p class="section-lead">Escolha o assunto e a mensagem já vai pronta.</p>
 
-        <div class="contact-buttons">
-          <a href="https://wa.me/5588981048374" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-            Falar no WhatsApp
+        <div class="contact-options">
+          <a href="https://wa.me/5588981048374?text=Oi%20Pedro!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar%20sobre%20uma%20vaga."
+            target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Tenho uma vaga
           </a>
-
-          <a href="#projects" class="btn btn-secondary">
-            Ver projetos
+          <a href="https://wa.me/5588981048374?text=Oi%20Pedro!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20uma%20landing%20page%20para%20o%20meu%20neg%C3%B3cio."
+            target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            Quero um site
           </a>
         </div>
+
+        <ul class="socials">
+          <li>
+            <a href="https://github.com/Pedro-Lucas007" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/social/github.svg" alt="" width="20" height="20"> GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/pedro.dev007" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/social/instagram.svg" alt="" width="20" height="20"> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/5588981048374" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/social/whatsapp.svg" alt="" width="20" height="20"> WhatsApp
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 
   </main>
 
-  <!-- RODAPÉ -->
   <footer class="footer">
     <div class="container footer-content">
-      <div class="footer-brand">
-        <span>© 2026 FS ENG Dev & Learn</span>
-      </div>
-
-      <div class="footer-socials">
-        <a href="https://github.com/Pedro-Lucas007" target="_blank" rel="noopener noreferrer" class="footer-social">
-          <img src="assets/icons/social/github.svg" alt="GitHub">
-        </a>
-
-        <a href="https://www.instagram.com/pedroo.llucas007" target="_blank" rel="noopener noreferrer"
-          class="footer-social">
-          <img src="assets/icons/social/instagram.svg" alt="Instagram">
-        </a>
-
-        <a href="https://wa.me/5588981048374" target="_blank" rel="noopener noreferrer" class="footer-social">
-          <img src="assets/icons/social/whatsapp.svg" alt="WhatsApp">
-        </a>
-      </div>
+      <span>PEDRO.DEV · Pedro Lucas · <span id="ano">2026</span></span>
+      <a href="#inicio">Voltar ao topo ↑</a>
     </div>
   </footer>
 
